@@ -22,11 +22,9 @@ public class NewGuest{
     public String GetFName(){
         return newFName;
     }
-
     public String GetLName(){
         return newLName;
     }
-
     public int GetComp(){
         return newComp;
     }
